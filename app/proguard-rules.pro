@@ -1,0 +1,2 @@
+-keep class org.rpawdev.nyplayer.** { *; }
+-keepattributes *JavascriptInterface*
