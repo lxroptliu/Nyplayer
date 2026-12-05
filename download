@@ -1,0 +1,23 @@
+# 签名与本地配置（切勿提交）
+nyplayer.jks
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# 构建产物
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle / IDE
+.gradle/
+.idea/
+*.iml
+.DS_Store
+
+# 日志
+*.log
